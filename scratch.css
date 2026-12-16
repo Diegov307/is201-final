@@ -24,3 +24,17 @@ h2 { font-size:clamp(1.5rem,4vw,2.2rem); line-height:1.2; margin:.5rem 0 1rem; }
 .note { font: .85rem/1.6 Arial,sans-serif; color:#52696b; }.callout { background:#d6e6df; }footer { text-align:center; padding:1.5rem; font: .9rem/1.6 Arial,sans-serif; }a:focus-visible { outline:3px solid #a66b1d; outline-offset:4px; }
 @media(max-width:650px){.banner,.comparison{grid-template-columns:1fr}.banner{margin:1.5rem auto}.tableau-frame iframe{height:650px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Design refinement: alpine editorial palette and responsive layouts */
+:root{--ink:#192b3b;--navy:#122b40;--teal:#17645b;--paper:#f4f6f7;--line:#dce3e7}
+body{background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.75;font-size:16px}
+.topbar{background:var(--navy);padding:1.1rem max(5%,calc((100% - 1120px)/2));box-shadow:0 1px 0 #ffffff20}
+.topbar a{text-decoration:none;font-weight:600}.topbar a:hover{text-decoration:underline}.topbar nav{gap:1.4rem}
+.banner{max-width:1120px;margin:0 auto;padding:4.8rem 1.25rem 4rem;gap:3rem;grid-template-columns:1fr 1.05fr;align-items:center}
+.banner h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3rem,7vw,5.7rem);line-height:1;letter-spacing:-.055em;color:var(--navy)}
+.banner p:not(.label){color:#41556a;max-width:35rem;font-size:1.12rem}.banner img{border-radius:5px;box-shadow:0 20px 55px #122b4020;aspect-ratio:4/3;object-fit:cover}
+.label{color:#276e68;letter-spacing:.17em}.page{max-width:1120px;padding:0 1.25rem 3rem}
+.panel{border:1px solid var(--line);border-radius:5px;padding:clamp(1.4rem,4vw,3rem);margin-bottom:1.5rem;box-shadow:0 6px 20px #122b4006}.panel h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(1.9rem,4vw,2.9rem);letter-spacing:-.035em;color:var(--navy)}
+.panel>p:not(.label):not(.note){max-width:78ch;color:#405267}.comparison{gap:1.25rem}.comparison>div{border-radius:4px;padding:1.5rem;background:#edf3f4;border-left:3px solid #377c78}.comparison h3{font-size:1.3rem;color:var(--navy)}.comparison strong{display:block;margin-top:.8rem;font-size:1.25rem}
+.resort-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;padding-left:1.5rem}.resort-list>li{padding:1rem 1rem 1rem .4rem;font-size:1.15rem}.resort-list ul{font-size:1rem;line-height:1.9;color:#405267}.pill{background:var(--navy);border-radius:4px;padding:.9rem 1.4rem}.pill:hover{background:#24536b}.video,.tableau-frame{border-radius:4px;overflow:hidden;border:1px solid var(--line)}.tableau-frame{overflow:auto}.note{margin-top:1rem;color:#526276}.callout{background:#e5eeef;border-color:#cddfe2}.callout h2{margin-top:0}footer{background:var(--navy);color:#dbe5ec;padding:2rem 1rem}footer a{color:#f2f7fa}
+@media(max-width:720px){.banner{grid-template-columns:1fr;padding:2.5rem 1.25rem;gap:1.4rem}.banner img{aspect-ratio:16/9}.resort-list,.comparison{grid-template-columns:1fr;gap:.5rem}.topbar nav{gap:.8rem}.panel{margin-bottom:1rem}.banner h1{font-size:clamp(3rem,11vw,4.5rem)}}
